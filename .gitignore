@@ -2,6 +2,6 @@ __pycache__/
 *.pyc
 .env
 .venv/
+.venv_master/
 .pytest_cache/
-*.png
-*.jpg
+
